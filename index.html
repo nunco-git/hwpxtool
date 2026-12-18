@@ -767,7 +767,7 @@ function renderHome() {
     });
     sec.appendChild(grid);
     const prev = box.lastElementChild;
-    if (cat.id === "budget" && prev && prev.classList.contains("cat-form")) { sec.style.marginTop = "22px"; prev.appendChild(sec); }  // 서식 만들기 바로 아래(같은 칸)에 배치
+    if (cat.id === "budget" && prev && prev.classList.contains("cat-form")) { sec.style.marginTop = "40px"; sec.style.paddingTop = "26px"; sec.style.borderTop = "2px solid #e2e8f0"; prev.appendChild(sec); }  // 서식 만들기 바로 아래(같은 칸)에 배치
     else box.appendChild(sec);
   });
 }
