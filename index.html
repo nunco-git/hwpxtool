@@ -753,7 +753,7 @@ function renderHome() {
     const grid = document.createElement("div"); grid.className = "card-grid";
     tools.forEach(t => {
       const b = document.createElement("button"); b.type = "button"; b.className = "tcard";
-      b.innerHTML = '<div class="th"><div class="ti">' + t.icon + '</div><div class="tn"></div><div class="go">열기</div></div><div class="td"></div>';
+      b.innerHTML = '<div class="th"><div class="ti">' + t.icon + '</div><div class="tn"></div></div><div class="td"></div>';
       { const tn = b.querySelector(".tn"), mm = /^(.*?)\s*\((.+)\)\s*$/.exec(t.name); if (mm && mm[1].length <= 12 && mm[2].length <= 16) { tn.textContent = mm[1]; const sm = document.createElement("small"); sm.textContent = mm[2]; tn.appendChild(sm); } else tn.textContent = t.name; } b.querySelector(".td").textContent = t.desc;
       b.addEventListener("click", () => { openTool(t.id, true); window.scrollTo(0, 0); });
       grid.appendChild(b);
